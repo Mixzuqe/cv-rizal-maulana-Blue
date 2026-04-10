@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizal Maulana | Portofolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        black: '#000000',
+                        dark: '#020617',
+                        blue: {
+                            100: '#dbeafe',
+                            300: '#93c5fd',
+                            500: '#3b82f6',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                            glow: '#0055ff',
+                            neon: '#00e5ff'
+                        }
+                    },
+                    fontFamily: {
+                        oswald: ['Oswald', 'sans-serif'],
+                        space: ['Space Grotesk', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'marquee': 'marquee 25s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-space antialiased selection:bg-blue-500 selection:text-black overflow-hidden" id="body-lock">
+
+    <div id="preloader" class="fixed inset-0 z-[9999] bg-black flex flex-col justify-center items-center transition-all duration-700 ease-in-out">
+        <div class="relative flex justify-center items-center">
+            <div class="absolute animate-spin w-32 h-32 rounded-full border-t-4 border-b-4 border-blue-neon"></div>
+            <div class="absolute animate-ping w-24 h-24 rounded-full border-4 border-blue-500 opacity-20"></div>
+            <span class="font-oswald text-4xl font-bold text-blue-100 glow-text z-10">R<span class="text-blue-500">.</span></span>
+        </div>
+        <p class="mt-8 font-space text-blue-500 tracking-[0.3em] text-sm animate-pulse uppercase font-bold">Initiating...</p>
+    </div>
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-black/80 backdrop-blur-md border border-blue-900/50 rounded-full w-[95%] max-w-7xl px-8 py-4 flex justify-between items-center shadow-[0_0_20px_rgba(0,85,255,0.15)] transition-all">
+        <a href="#hero" class="font-oswald text-2xl font-bold text-blue-500 tracking-wider glow-text flex items-center">
+            Rizal<span class="text-blue-100">.</span>
+        </a>
+        <div class="hidden md:flex space-x-8 text-blue-100 text-sm font-semibold tracking-widest uppercase">
+            <a href="#about" class="hover:text-blue-neon hover:glow-text transition-all duration-300">About</a>
+            <a href="#skills" class="hover:text-blue-neon hover:glow-text transition-all duration-300">Skills</a>
+            <a href="#tools" class="hover:text-blue-neon hover:glow-text transition-all duration-300">Tools</a>
+            <a href="#contact" class="hover:text-blue-neon hover:glow-text transition-all duration-300">Contact</a>
+        </div>
+    </nav>
+
+    <div class="fixed top-1/4 left-0 w-full overflow-hidden pointer-events-none z-0 opacity-5">
+        <h1 class="font-oswald text-[20vw] leading-none text-blue-500 whitespace-nowrap">
+            RIZAL MAULANA RIZAL MAULANA
+        </h1>
+    </div>
+
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-32 pb-20 px-6 z-10">
+        <div class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1 flex flex-col justify-center text-left">
+                <p class="text-blue-100 font-space font-bold text-xl mb-2 reveal">Welcome</p>
+                <h1 class="font-oswald font-bold text-5xl md:text-6xl lg:text-7xl text-blue-500 glow-text mb-6 reveal">
+                    Hello Everyone I'm Rizal
+                </h1>
+                
+                <p class="text-blue-300 font-space leading-relaxed mb-8 reveal max-w-xl text-base md:text-lg">
+                    Saya adalah web developer (<span id="typed-text" class="text-blue-neon"></span><span class="cursor"></span>) yang berfokus membangun website modern, responsif, dan efisien. Dengan keahlian yang terus berkembang dalam HTML, CSS, dan JavaScript.
+                </p>
+
+                <div class="flex flex-wrap gap-4 mb-10 reveal">
+                    <div class="bg-black border border-blue-900/50 rounded-2xl p-4 flex-1 min-w-[120px] text-center shadow-[0_0_15px_rgba(0,85,255,0.15)] hover:border-blue-500 transition-colors">
+                        <h3 class="text-3xl md:text-4xl font-oswald text-blue-500 font-bold glow-text mb-1">10+</h3>
+                        <p class="text-blue-300 text-xs font-space tracking-widest uppercase">Project Completed</p>
+                    </div>
+                    <div class="bg-black border border-blue-900/50 rounded-2xl p-4 flex-1 min-w-[120px] text-center shadow-[0_0_15px_rgba(0,85,255,0.15)] hover:border-blue-500 transition-colors">
+                        <h3 class="text-3xl md:text-4xl font-oswald text-blue-500 font-bold glow-text mb-1">1+</h3>
+                        <p class="text-blue-300 text-xs font-space tracking-widest uppercase">Years Experience</p>
+                    </div>
+                    <div class="bg-black border border-blue-900/50 rounded-2xl p-4 flex-1 min-w-[120px] text-center shadow-[0_0_15px_rgba(0,85,255,0.15)] hover:border-blue-500 transition-colors">
+                        <h3 class="text-3xl md:text-4xl font-oswald text-blue-500 font-bold glow-text mb-1">99+</h3>
+                        <p class="text-blue-300 text-xs font-space tracking-widest uppercase">Happy Clients</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-6 mb-10 reveal">
+                    <a href="#contact" class="px-8 py-3 bg-blue-600 text-black font-space font-bold rounded-full hover:bg-blue-neon transition-all shadow-[0_0_20px_rgba(59,130,246,0.5)] flex items-center gap-2">
+                        Hire me <i class="ph ph-arrow-right font-bold text-lg"></i>
+                    </a>
+                    <a href="Rizal-CV.pdf" download="CV_Rizal_Maulana.pdf" class="px-8 py-3 bg-transparent border-2 border-blue-800 text-blue-100 font-space font-bold rounded-full hover:border-blue-500 hover:text-blue-neon transition-all flex items-center gap-2">
+                        Download CV
+                    </a>
+                </div>
+
+                <div class="flex gap-6 reveal">
+                    <a href="https://github.com/Mixzuqe" class="text-blue-500 hover:text-blue-neon hover:glow-text text-2xl transition-all"><i class="ph ph-github-logo"></i></a>
+                    <a href="https://instagram.com/MIXZU01" class="text-blue-500 hover:text-blue-neon hover:glow-text text-2xl transition-all"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://youtube.com/@MixzuClip" class="text-blue-500 hover:text-blue-neon hover:glow-text text-2xl transition-all"><i class="ph ph-youtube-logo"></i></a>
+                    <a href="https://tiktok.com/@mixzufrenn" class="text-blue-500 hover:text-blue-neon hover:glow-text text-2xl transition-all"><i class="ph ph-tiktok-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="order-1 lg:order-2 flex justify-center lg:justify-end reveal relative mt-10 lg:mt-0">
+                <div class="relative w-64 h-[30rem] md:w-72 md:h-[34rem] lg:w-80 lg:h-[38rem] animate-float">
+                    <div class="absolute top-12 -left-6 md:-left-12 z-20 bg-black/90 backdrop-blur-md border border-blue-800 rounded-xl px-4 py-2 flex items-center gap-3 shadow-[0_0_20px_rgba(0,229,255,0.2)]">
+                        <div class="bg-blue-900/50 p-1.5 rounded-lg">
+                            <i class="ph ph-device-mobile text-blue-neon text-xl"></i>
+                        </div>
+                        <span class="text-blue-100 text-sm font-space font-bold">Responsive</span>
+                    </div>
+
+                    <div class="w-full h-full rounded-[2.5rem] overflow-hidden border-4 border-blue-900/50 shadow-[0_0_40px_rgba(0,85,255,0.4)] relative z-10 bg-black">
+                        <div class="w-full h-full rounded-[2.2rem] overflow-hidden border-[6px] border-black relative">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-1/3 h-5 bg-black rounded-b-xl z-20"></div>
+                            <video src="furina.mp4" autoplay loop muted playsinline class="w-full h-full object-cover"></video>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent z-10 pointer-events-none"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute bottom-20 -left-8 md:-left-16 z-20 bg-black/90 backdrop-blur-md border border-blue-800 rounded-xl px-4 py-2 flex items-center gap-3 shadow-[0_0_20px_rgba(0,229,255,0.2)]">
+                        <div class="bg-blue-900/50 p-1.5 rounded-lg">
+                            <i class="ph ph-code text-blue-neon text-xl"></i>
+                        </div>
+                        <span class="text-blue-100 text-sm font-space font-bold">Clean code</span>
+                    </div>
+
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-blue-600/20 blur-[80px] -z-10 rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full py-4 bg-blue-900/20 border-y border-blue-800/50 overflow-hidden flex whitespace-nowrap z-10 relative mt-12 lg:mt-0">
+        <div class="animate-marquee flex gap-10 items-center font-oswald text-2xl text-blue-500 tracking-widest uppercase font-bold">
+            <span>• HTML</span>
+            <span>• JAVASCRIPT</span>
+            <span>• PYTHON</span>
+            <span>• PHP</span>
+            <span>• FIGMA</span>
+            <span>• VS CODE</span>
+            <span>• ANTIGRAVITY</span>
+            <span>• HTML</span>
+            <span>• JAVASCRIPT</span>
+            <span>• PYTHON</span>
+            <span>• PHP</span>
+            <span>• FIGMA</span>
+            <span>• VS CODE</span>
+            <span>• ANTIGRAVITY</span>
+        </div>
+    </div>
+
+    <section id="about" class="relative py-24 px-6 z-10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-12 items-center">
+            <div class="md:w-1/2 reveal">
+                <h2 class="font-oswald text-outline text-6xl md:text-8xl font-bold uppercase mb-4">ABOUT</h2>
+                <h2 class="font-oswald text-4xl md:text-5xl text-blue-100 font-bold uppercase -mt-8 mb-6 glow-text">ME.</h2>
+            </div>
+            <div class="md:w-1/2 reveal">
+                <p class="text-blue-300 text-lg md:text-xl leading-relaxed mb-8 border-l-2 border-blue-500 pl-6">
+                    Saya adalah seorang mahasiswa dengan semangat besar di bidang teknologi, berfokus pada pengembangan sistem dan desain yang tidak hanya berfungsi secara logis, tetapi juga tampil dengan estetika yang elegan dan berkarakter.
+                </p>
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="p-6 bg-dark border border-blue-900/50 rounded-lg hover:border-blue-500 transition-colors">
+                        <p class="text-blue-500 text-sm font-bold uppercase tracking-widest mb-1">Program Studi</p>
+                        <h3 class="font-oswald text-2xl text-blue-100 uppercase tracking-wide">Sistem Informasi</h3>
+                    </div>
+                    <div class="p-6 bg-dark border border-blue-900/50 rounded-lg hover:border-blue-500 transition-colors">
+                        <p class="text-blue-500 text-sm font-bold uppercase tracking-widest mb-1">Kampus</p>
+                        <h3 class="font-oswald text-2xl text-blue-100 uppercase tracking-wide">Universitas Muhammadiyah Palangkaraya</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="relative py-24 px-6 bg-dark z-10 border-t border-blue-900/30">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="font-oswald text-5xl md:text-6xl text-blue-100 font-bold uppercase tracking-wide mb-2 glow-text">Tech Arsenal</h2>
+                <p class="text-blue-500 font-space tracking-widest uppercase text-sm">Skills & Tools</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="reveal">
+                    <h3 class="font-oswald text-3xl text-blue-300 mb-6 uppercase tracking-wider border-b border-blue-900/50 pb-4">Programming</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="glow-box bg-black p-6 rounded-xl flex flex-col items-center justify-center gap-3 group">
+                            <i class="ph ph-file-html text-4xl text-blue-700 group-hover:text-blue-neon transition-colors"></i>
+                            <span class="font-space font-bold text-blue-100 tracking-wider">HTML</span>
+                        </div>
+                        <div class="glow-box bg-black p-6 rounded-xl flex flex-col items-center justify-center gap-3 group">
+                            <i class="ph ph-file-js text-4xl text-blue-700 group-hover:text-blue-neon transition-colors"></i>
+                            <span class="font-space font-bold text-blue-100 tracking-wider">JavaScript</span>
+                        </div>
+                        <div class="glow-box bg-black p-6 rounded-xl flex flex-col items-center justify-center gap-3 group">
+                            <i class="ph ph-file-code text-4xl text-blue-700 group-hover:text-blue-neon transition-colors"></i>
+                            <span class="font-space font-bold text-blue-100 tracking-wider">Python</span>
+                        </div>
+                        <div class="glow-box bg-black p-6 rounded-xl flex flex-col items-center justify-center gap-3 group">
+                            <i class="ph ph-code-block text-4xl text-blue-700 group-hover:text-blue-neon transition-colors"></i>
+                            <span class="font-space font-bold text-blue-100 tracking-wider">PHP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal" id="tools">
+                    <h3 class="font-oswald text-3xl text-blue-300 mb-6 uppercase tracking-wider border-b border-blue-900/50 pb-4">Software / Tools</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="glow-box bg-black p-6 rounded-xl flex flex-col items-center justify-center gap-3 group">
+                            <i class="ph ph-figma-logo text-4xl text-blue-700 group-hover:text-blue-neon transition-colors"></i>
+                            <span class="font-space font-bold text-blue-100 tracking-wider text-sm">Figma</span>
+                        </div>
+                        <div class="glow-box bg-black p-6 rounded-xl flex flex-col items-center justify-center gap-3 group">
+                            <i class="ph ph-brackets-angle text-4xl text-blue-700 group-hover:text-blue-neon transition-colors"></i>
+                            <span class="font-space font-bold text-blue-100 tracking-wider text-sm text-center">VS Code</span>
+                        </div>
+                        <div class="glow-box bg-black p-6 rounded-xl flex flex-col items-center justify-center gap-3 group sm:col-span-3 md:col-span-2 lg:col-span-1">
+                            <i class="ph ph-rocket-launch text-4xl text-blue-700 group-hover:text-blue-neon transition-colors"></i>
+                            <span class="font-space font-bold text-blue-100 tracking-wider text-sm">Antigravity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="relative py-32 px-6 z-10 flex flex-col items-center justify-center text-center">
+        <h2 class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 font-oswald text-[15vw] text-blue-900/10 font-bold uppercase whitespace-nowrap pointer-events-none">
+            GET IN TOUCH
+        </h2>
+        
+        <div class="relative z-10 reveal">
+            <h2 class="font-oswald text-5xl md:text-7xl text-blue-100 font-bold uppercase mb-4 glow-text">LET'S CONNECT</h2>
+            <p class="text-blue-300 text-lg mb-12 max-w-xl mx-auto">Tertarik untuk berkolaborasi atau memiliki proyek yang ingin diwujudkan bersama? Mari terhubung melalui platform di bawah ini.</p>
+            
+            <div class="flex flex-wrap justify-center gap-6 mb-16">
+                <a href="https://tiktok.com/@mixzufrenn" target="_blank" class="group flex items-center gap-3 px-6 py-3 bg-black border border-blue-800 rounded-full hover:border-blue-neon shadow-[0_0_10px_rgba(0,0,0,0)] hover:shadow-[0_0_20px_rgba(0,229,255,0.4)] transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="ph ph-tiktok-logo text-2xl text-blue-500 group-hover:text-blue-neon"></i>
+                    <span class="font-space font-bold text-blue-100 tracking-wider text-sm hidden sm:block">@mixzufrenn</span>
+                </a>
+                
+                <a href="https://instagram.com/MIXZU01" target="_blank" class="group flex items-center gap-3 px-6 py-3 bg-black border border-blue-800 rounded-full hover:border-blue-neon shadow-[0_0_10px_rgba(0,0,0,0)] hover:shadow-[0_0_20px_rgba(0,229,255,0.4)] transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="ph ph-instagram-logo text-2xl text-blue-500 group-hover:text-blue-neon"></i>
+                    <span class="font-space font-bold text-blue-100 tracking-wider text-sm hidden sm:block">@MIXZU01</span>
+                </a>
+
+                <a href="https://youtube.com/@MixzuClip" target="_blank" class="group flex items-center gap-3 px-6 py-3 bg-black border border-blue-800 rounded-full hover:border-blue-neon shadow-[0_0_10px_rgba(0,0,0,0)] hover:shadow-[0_0_20px_rgba(0,229,255,0.4)] transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="ph ph-youtube-logo text-2xl text-blue-500 group-hover:text-blue-neon"></i>
+                    <span class="font-space font-bold text-blue-100 tracking-wider text-sm hidden sm:block">@MixzuClip</span>
+                </a>
+
+                <a href="https://github.com/Mixzuqe" target="_blank" class="group flex items-center gap-3 px-6 py-3 bg-black border border-blue-800 rounded-full hover:border-blue-neon shadow-[0_0_10px_rgba(0,0,0,0)] hover:shadow-[0_0_20px_rgba(0,229,255,0.4)] transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="ph ph-github-logo text-2xl text-blue-500 group-hover:text-blue-neon"></i>
+                    <span class="font-space font-bold text-blue-100 tracking-wider text-sm hidden sm:block">Mixzuqe</span>
+                </a>
+            </div>
+
+           <a href="https://wa.me/6289691115093" target="_blank" class="inline-block px-10 py-5 bg-blue-600 text-black font-oswald font-bold text-xl uppercase tracking-widest transition-all hover:bg-blue-neon shadow-[0_0_20px_#3b82f6] rounded">
+                HIRE ME NOW
+            </a>
+        </div>
+    </section>
+
+    <footer class="border-t border-blue-900/50 py-8 text-center bg-black relative z-10">
+        <p class="font-space text-blue-500 text-sm tracking-widest">
+            &copy; 2026 <span class="text-blue-100 font-bold">Rizal Maulana</span>. Designed with Logic & Elegance.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+/* Custom CSS untuk efek Typography dan Glow */
+body {
+    background-color: #000000;
+    color: #dbeafe; /* Pale blue */
+    overflow-x: hidden;
+}
+
+/* Typography Outline Effect (Sangat cocok untuk tema Typography) */
+.text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px #3b82f6;
+    transition: all 0.3s ease;
+}
+
+.text-outline:hover {
+    color: #3b82f6;
+    text-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+}
+
+/* Neon Glow Effect */
+.glow-box {
+    box-shadow: 0 0 15px rgba(0, 85, 255, 0.4), inset 0 0 15px rgba(0, 85, 255, 0.2);
+    border: 1px solid rgba(59, 130, 246, 0.5);
+    transition: all 0.4s ease;
+}
+
+.glow-box:hover {
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.6), inset 0 0 20px rgba(0, 229, 255, 0.3);
+    border-color: #00e5ff;
+    transform: translateY(-5px);
+}
+
+.glow-text {
+    text-shadow: 0 0 10px rgba(59, 130, 246, 0.7);
+}
+
+/* Scroll Reveal Animation Classes */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #000000;
+}
+::-webkit-scrollbar-thumb {
+    background: #1d4ed8;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #3b82f6;
+}
+
+/* Typing Cursor */
+.cursor {
+    display: inline-block;
+    width: 3px;
+    height: 1em;
+    background-color: #00e5ff;
+    animation: blink 1s step-end infinite;
+    vertical-align: text-bottom;
+    box-shadow: 0 0 8px #00e5ff;
+}
+
+/* Preloader Fade Out Effect */
+.preloader-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: scale(1.1); /* Memberikan efek zoom out sedikit saat hilang */
+}
+@keyframes blink { 50% { opacity: 0; } }
